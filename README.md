@@ -4,7 +4,7 @@ I build open-source tools for AI agents and interactive experiments in mathemati
 
 我做智能体开发工具和交互式数学实验，欢迎交流智能体评估、开源软件和研究复现。
 
-**[Selected work · 精选作品](https://shengtenghou4-star.github.io/#featured)** · **[Research · 研究](https://shengtenghou4-star.github.io/#research)** · **[29 projects · 项目目录](https://shengtenghou4-star.github.io/#all)** · **[Contact · 联系我](https://shengtenghou4-star.github.io/#about)**
+**[Selected work · 精选作品](https://shengtenghou4-star.github.io/#featured)** · **[Research · 研究](https://shengtenghou4-star.github.io/#research)** · **[34 projects · 项目目录](https://shengtenghou4-star.github.io/#all)** · **[Contact · 联系我](https://shengtenghou4-star.github.io/#about)**
 
 ### Selected work · 精选作品
 
@@ -25,6 +25,11 @@ Can a specific 13 × 18 matrix with 116 ones grow to 14 × 19 with 128 ones? [Re
 
 | Project · 项目 | Browser · 浏览器 |
 |---|---|
+| [Cape Flight · 云岬飞行](https://github.com/shengtenghou4-star/cape-flight) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/cape-flight) |
+| [Cloudtop · 云顶中心](https://github.com/shengtenghou4-star/cloudtop) | [Try ↗](https://shengtenghou4-star.github.io/cloudtop/) |
+| [Four Pillars · 八字明盘](https://github.com/shengtenghou4-star/pillar-calendar) | [Try ↗](https://shengtenghou4-star.github.io/pillar-calendar/) |
+| [Tour 1000 · 千城路线实验室](https://github.com/shengtenghou4-star/tour-1000) | [Try ↗](https://shengtenghou4-star.github.io/tour-1000/) |
+| [OpenRe Lab · 再保险实验室](https://github.com/shengtenghou4-star/openre-lab) | [Try ↗](https://shengtenghou4-star.github.io/openre-lab/) |
 | [Lock Cube · 互锁方块](https://github.com/shengtenghou4-star/lock-cube) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/lock-cube) |
 | [Bounty Radar · 悬赏机会雷达](https://github.com/shengtenghou4-star/bounty-radar) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/bounty-radar) |
 | [100M Sprint · 百米征途](https://github.com/shengtenghou4-star/sprint-100) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/sprint-100) |
