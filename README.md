@@ -3,7 +3,18 @@
 I build tools for coding agents, browser simulations and reproducible mathematics.  
 我做编程智能体工具、浏览器模拟和可复算的数学实验。
 
-**[Explore 23 projects](https://shengtenghou4-star.github.io/?lang=en)** · **[中文项目目录](https://shengtenghou4-star.github.io/?lang=zh)** · **[23 browser demos](https://shengtenghou4-star.github.io/#demos)**
+**[Explore 29 projects](https://shengtenghou4-star.github.io/?lang=en)** · **[中文项目目录](https://shengtenghou4-star.github.io/?lang=zh)** · **[29 browser demos](https://shengtenghou4-star.github.io/#demos)**
+
+### New releases · 新发布
+
+| Project · 项目 | Browser · 浏览器 |
+|---|---|
+| [Orbit Atlas · 宇宙漫游仪](https://github.com/shengtenghou4-star/orbit-atlas) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/orbit-atlas) |
+| [Lock Cube · 互锁方块](https://github.com/shengtenghou4-star/lock-cube) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/lock-cube) |
+| [Bounty Radar · 悬赏机会雷达](https://github.com/shengtenghou4-star/bounty-radar) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/bounty-radar) |
+| [100M Sprint · 百米征途](https://github.com/shengtenghou4-star/sprint-100) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/sprint-100) |
+| [Thump Lab · 敲瓜实验室](https://github.com/shengtenghou4-star/thump-lab) | [Try ↗](https://shengtenghou4-star.github.io/thump-lab/) |
+| [EconSim · 宏观政策实验室](https://github.com/shengtenghou4-star/econ-sim) | [Try ↗](https://shengtenghou4-star.github.io/econ-sim/) |
 
 ### Practice · 技能练习
 
