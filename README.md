@@ -4,7 +4,7 @@ I build open-source tools for AI agents and interactive experiments in mathemati
 
 我做智能体开发工具和交互式数学实验，欢迎交流智能体评估、开源软件和研究复现。
 
-**[Selected work · 精选作品](https://shengtenghou4-star.github.io/#featured)** · **[Research · 研究](https://shengtenghou4-star.github.io/#research)** · **[34 projects · 项目目录](https://shengtenghou4-star.github.io/#all)** · **[Contact · 联系我](https://shengtenghou4-star.github.io/#about)**
+**[Selected work · 精选作品](https://shengtenghou4-star.github.io/#featured)** · **[Research · 研究](https://shengtenghou4-star.github.io/#research)** · **[39 projects · 项目目录](https://shengtenghou4-star.github.io/#all)** · **[Contact · 联系我](https://shengtenghou4-star.github.io/#about)**
 
 ### Selected work · 精选作品
 
@@ -25,6 +25,11 @@ Can a specific 13 × 18 matrix with 116 ones grow to 14 × 19 with 128 ones? [Re
 
 | Project · 项目 | Browser · 浏览器 |
 |---|---|
+| [PaymentIntegrity · 复核排班台](https://github.com/shengtenghou4-star/payment-integrity) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/payment-integrity) |
+| [Evidence Dock · 证据存储检查器](https://github.com/shengtenghou4-star/evidence-dock) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/evidence-dock) |
+| [Xiangqi Arena · 楚河棋局](https://github.com/shengtenghou4-star/xiangqi-arena) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/xiangqi-arena) |
+| [Focus Grove · 长伴](https://github.com/shengtenghou4-star/focus-grove) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/focus-grove) |
+| [Gather Radar · 同行活动雷达](https://github.com/shengtenghou4-star/gather-radar) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/gather-radar) |
 | [Cape Flight · 云岬飞行](https://github.com/shengtenghou4-star/cape-flight) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/cape-flight) |
 | [Cloudtop · 云顶中心](https://github.com/shengtenghou4-star/cloudtop) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/cloudtop) |
 | [Four Pillars · 八字明盘](https://github.com/shengtenghou4-star/pillar-calendar) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/pillar-calendar) |
