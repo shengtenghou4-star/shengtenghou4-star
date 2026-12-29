@@ -4,7 +4,7 @@ I build open-source tools for AI agents and interactive experiments in mathemati
 
 我做智能体开发工具和交互式数学实验，欢迎交流智能体评估、开源软件和研究复现。
 
-**[Selected work · 精选作品](https://shengtenghou4-star.github.io/#featured)** · **[Research · 研究](https://shengtenghou4-star.github.io/#research)** · **[39 projects · 项目目录](https://shengtenghou4-star.github.io/#all)** · **[Contact · 联系我](https://shengtenghou4-star.github.io/#about)**
+**[Selected work · 精选作品](https://shengtenghou4-star.github.io/#featured)** · **[Research · 研究](https://shengtenghou4-star.github.io/#research)** · **[44 projects · 项目目录](https://shengtenghou4-star.github.io/#all)** · **[Contact · 联系我](https://shengtenghou4-star.github.io/#about)**
 
 ### Selected work · 精选作品
 
@@ -25,6 +25,11 @@ Can a specific 13 × 18 matrix with 116 ones grow to 14 × 19 with 128 ones? [Re
 
 | Project · 项目 | Browser · 浏览器 |
 |---|---|
+| [Task Relay · 任务接力](https://github.com/shengtenghou4-star/task-relay) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/task-relay) |
+| [City Tides · 城势](https://github.com/shengtenghou4-star/city-tides) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/city-tides) |
+| [Forecast Check · 天气预报复盘](https://github.com/shengtenghou4-star/forecast-check) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/forecast-check) |
+| [Model Route · 本地模型路由](https://github.com/shengtenghou4-star/model-route) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/model-route) |
+| [Agent Policy Lab · 代理权限演练](https://github.com/shengtenghou4-star/agent-policy-lab) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/agent-policy-lab) |
 | [PaymentIntegrity · 复核排班台](https://github.com/shengtenghou4-star/payment-integrity) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/payment-integrity) |
 | [Evidence Dock · 证据存储检查器](https://github.com/shengtenghou4-star/evidence-dock) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/evidence-dock) |
 | [Xiangqi Arena · 楚河棋局](https://github.com/shengtenghou4-star/xiangqi-arena) | [Try ↗](https://huggingface.co/spaces/shengtenghou4/xiangqi-arena) |
